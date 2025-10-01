@@ -1,0 +1,44 @@
+{
+  "name": "cf_ai_netsentinel",
+  "version": "1.0.0",
+  "description": "AI-powered security analyst for Cloudflare internship assessment",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "concurrently \"npm run dev\" \"npm run ui:dev\" --names \"backend,frontend\" --prefix-colors \"blue,green\"",
+    "dev": "wrangler dev",
+    "ui:dev": "cd src/ui && npm run dev",
+    "deploy": "wrangler deploy",
+    "build": "tsc",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:watch": "vitest --watch",
+    "test:unit": "vitest run test/unit",
+    "test:integration": "vitest run test/integration",
+    "pages:dev": "wrangler pages dev ./dist",
+    "pages:deploy": "wrangler pages deploy ./dist"
+  },
+  "keywords": [
+    "cloudflare",
+    "ai",
+    "security",
+    "workers",
+    "durable-objects"
+  ],
+  "author": "NetSentinel Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240725.0",
+    "@types/node": "^20.14.10",
+    "@vitest/coverage-v8": "^2.0.3",
+    "concurrently": "^9.2.1",
+    "miniflare": "^3.20240821.1",
+    "typescript": "^5.5.3",
+    "vitest": "^2.0.3",
+    "wrangler": "^3.78.12"
+  },
+  "dependencies": {
+    "@cloudflare/ai": "^1.0.59",
+    "agents": "^0.1.0"
+  }
+}

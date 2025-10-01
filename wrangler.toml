@@ -1,0 +1,45 @@
+name = "netsentinel"
+main = "src/index.ts"
+compatibility_date = "2024-09-29"
+compatibility_flags = ["nodejs_compat"]
+
+# Durable Objects for Security Agent
+[[durable_objects.bindings]]
+name = "SECURITY_AGENT"
+class_name = "SecurityAgent"
+
+# Durable Object migrations
+[[migrations]]
+tag = "v1"
+new_classes = ["SecurityAgent"]
+
+# Workers AI binding
+[ai]
+binding = "AI"
+
+# Vectorize for threat intelligence
+[[vectorize]]
+binding = "VECTORIZE"
+index_name = "threat-intelligence"
+dimensions = 768
+metric = "cosine"
+
+# Environment variables (set these via wrangler secret)
+[vars]
+ENVIRONMENT = "development"
+
+# KV for session storage (optional)
+[[kv_namespaces]]
+binding = "SESSIONS"
+id = "your-kv-namespace-id"
+preview_id = "your-preview-kv-namespace-id"
+
+# WebSockets
+[observability]
+enabled = true
+
+
+# Development settings
+[dev]
+local_protocol = "http"
+port = 8080

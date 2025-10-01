@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-dashboard-border;
+  }
+
+  html {
+    @apply h-full;
+  }
+
+  body {
+    @apply bg-dashboard-bg text-dashboard-text h-full min-h-screen;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  #root {
+    @apply h-full min-h-screen;
+  }
+
+  /* Custom scrollbar for dark theme */
+  ::-webkit-scrollbar {
+    @apply w-2 h-2;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-dashboard-bg;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-dashboard-border rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-slate-500;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-dashboard-panel border border-dashboard-border rounded-lg shadow-lg;
+  }
+
+  .btn {
+    @apply px-4 py-2 rounded-md font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-dashboard-bg;
+  }
+
+  .btn-primary {
+    @apply btn bg-primary-600 text-white hover:bg-primary-700 focus:ring-primary-500;
+  }
+
+  .btn-secondary {
+    @apply btn bg-dashboard-border text-dashboard-text hover:bg-slate-600 focus:ring-slate-500;
+  }
+
+  .btn-danger {
+    @apply btn bg-security-high text-white hover:bg-red-700 focus:ring-red-500;
+  }
+
+  .threat-badge {
+    @apply px-2 py-1 rounded-full text-xs font-medium;
+  }
+
+  .threat-low {
+    @apply threat-badge bg-green-900/50 text-green-300 border border-green-700;
+  }
+
+  .threat-medium {
+    @apply threat-badge bg-amber-900/50 text-amber-300 border border-amber-700;
+  }
+
+  .threat-high {
+    @apply threat-badge bg-red-900/50 text-red-300 border border-red-700;
+  }
+
+  .threat-critical {
+    @apply threat-badge bg-red-950/70 text-red-200 border border-red-600 animate-pulse;
+  }
+
+  .status-indicator {
+    @apply w-3 h-3 rounded-full inline-block;
+  }
+
+  .status-online {
+    @apply status-indicator bg-green-500 animate-pulse-slow;
+  }
+
+  .status-warning {
+    @apply status-indicator bg-amber-500 animate-pulse;
+  }
+
+  .status-error {
+    @apply status-indicator bg-red-500 animate-bounce-slow;
+  }
+
+  .metric-card {
+    @apply card p-6 hover:shadow-xl transition-shadow duration-300;
+  }
+
+  .chat-message {
+    @apply p-3 rounded-lg mb-3 max-w-[80%] break-words;
+  }
+
+  .chat-user {
+    @apply chat-message bg-primary-600 text-white ml-auto;
+  }
+
+  .chat-assistant {
+    @apply chat-message bg-dashboard-panel border border-dashboard-border;
+  }
+
+  .chat-system {
+    @apply chat-message bg-amber-900/30 border border-amber-700 text-amber-200 text-center mx-auto text-sm;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 10px currentColor;
+  }
+
+  .glass {
+    @apply bg-white/5 backdrop-blur-sm border border-white/10;
+  }
+
+  .security-glow {
+    box-shadow:
+      0 0 20px rgba(59, 130, 246, 0.3),
+      0 0 40px rgba(59, 130, 246, 0.1);
+  }
+}

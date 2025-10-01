@@ -1,0 +1,1 @@
+{"version":3,"file":"ThreatChart.d.ts","sourceRoot":"","sources":["../../../../src/ui/src/components/ThreatChart.tsx"],"names":[],"mappings":"AAAA,OAAO,KAAkB,MAAM,OAAO,CAAC;AAEvC,OAAO,EAAE,aAAa,EAAE,MAAM,UAAU,CAAC;AAGzC,UAAU,gBAAgB;IACxB,OAAO,EAAE,aAAa,EAAE,CAAC;CAC1B;AAED,QAAA,MAAM,WAAW,EAAE,KAAK,CAAC,EAAE,CAAC,gBAAgB,CA6H3C,CAAC;AAEF,eAAe,WAAW,CAAC"}

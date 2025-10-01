@@ -1,0 +1,1 @@
+{"version":3,"file":"ThreatOverview.d.ts","sourceRoot":"","sources":["../../../../src/ui/src/components/ThreatOverview.tsx"],"names":[],"mappings":"AAAA,OAAO,KAAkB,MAAM,OAAO,CAAC;AAEvC,OAAO,EAAE,aAAa,EAAE,MAAM,UAAU,CAAC;AAEzC,UAAU,mBAAmB;IAC3B,OAAO,EAAE,aAAa,EAAE,CAAC;CAC1B;AAED,QAAA,MAAM,cAAc,EAAE,KAAK,CAAC,EAAE,CAAC,mBAAmB,CAqHjD,CAAC;AAEF,eAAe,cAAc,CAAC"}
